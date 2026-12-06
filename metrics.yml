@@ -53,7 +53,7 @@ jobs:
             twichhs/ferramentas-para-dados,
             twichhs/ransomware_for_educational
 
-          # Acento carmesim nos títulos, pra combinar com o README
+          # Acento dourado nos títulos, pra combinar com o README
           extras_css: |
-            h2, h2 a { color: #E11D48 !important; }
-            .calendar-graph text.wday, .calendar-graph text.month { fill: #9CA3AF !important; }
+            h2, h2 a { color: #A88532 !important; }
+            .calendar-graph text.wday, .calendar-graph text.month { fill: #8C8273 !important; }
