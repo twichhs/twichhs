@@ -41,7 +41,7 @@ Estou me aprofundando em **estatística** e **modelagem de risco**.
 
 | Projeto | O que é |
 |---|---|
-| [Fraude em Cartão](https://github.com/twichhs/credit-card-fraud-detection) | Classificação com 1,7% de fraude: PR-AUC, validação estratificada e ajuste de threshold. |
+| [Fraude em Cartão](https://github.com/twichhs/ML-fraude-cartao-credito.git) | Classificação com 1,7% de fraude: PR-AUC, validação estratificada e ajuste de threshold. |
 | [Risco Cardíaco](https://github.com/twichhs/risk_heart_model) | Regressão Logística com SHAP, K-Fold e app em Streamlit. |
 | [Ferramentas para Dados](https://github.com/twichhs/ferramentas-para-dados) | Utilitários do dia a dia: amostragem, enriquecimento de CEP, distância geográfica e sanity checks. |
 
