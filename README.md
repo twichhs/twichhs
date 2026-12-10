@@ -1,98 +1,49 @@
-<!-- ═══════════════════════════════ HERO ═══════════════════════════════ -->
-<p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Leonardo Barros · Consultor de Analytics · Estatístico · Data Science"/>
-</p>
+# Leonardo Barros > Analytics & Machine Learning
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Consultor%20de%20Analytics-F5EFE3?style=for-the-badge" alt="Consultor de Analytics">
-  <img src="https://img.shields.io/badge/Estat%C3%ADstico-F5EFE3?style=for-the-badge" alt="Estatístico">
-  <img src="https://img.shields.io/badge/Data%20Science-F5EFE3?style=for-the-badge" alt="Data Science">
-</p>
+<img src="assets/medalhao.png" align="right" width="120" alt="Detalhe de A Tentação de Cristo, gravura de Gustave Doré"/>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/leonardo-barros-07330822a"><img src="https://img.shields.io/badge/LinkedIn-F5EFE3?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI0E4ODUzMiIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uNzEgMS42MzctMS40NTIgMy4zNy0xLjQ1MiAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B" alt="LinkedIn"></a>
-  <a href="mailto:leobarroscunha@gmail.com"><img src="https://img.shields.io/badge/Email-F5EFE3?style=for-the-badge&logo=gmail&logoColor=A88532" alt="Email"></a>
-  <a href="https://www.youtube.com/@twich6931"><img src="https://img.shields.io/badge/YouTube-F5EFE3?style=for-the-badge&logo=youtube&logoColor=A88532" alt="YouTube"></a>
-</p>
+*Consultor de Analytics*
 
-<!-- ═══════════════════════════════ SOBRE ═══════════════════════════════ -->
-## <img src="https://api.iconify.design/tabler/user-circle.svg?color=%23A88532" height="24" align="top"/> Sobre &nbsp;<sub><sup><i>Quis sum</i></sup></sub>
+Trabalho com dados do mercado automotivo e de seguros. Extraio e consolido bases com **SQL** e uso **Python** para análise exploratória, amostragem e modelos de **machine learning**, como propensão de sinistro, uso comercial do veículo, fraude em financiamento e segmentação de clientes.
 
-<table>
-<tr>
-<td width="55%" valign="top">
+Estou me aprofundando em **estatística** e **modelagem de risco**.
 
-**Consultor de Analytics** com perfil **híbrido entre analytics e solution selling**: monto **pipelines de dados**, proponho **features para modelos preditivos** de **precificação de seguros** e **risco** e levo isso para o cliente como proposta de valor.
+<sub><i>“Ao Senhor teu Deus adorarás, e só a Ele servirás.”</i> Mt 4,10</sub>
 
-Foco em **modelagem de risco**: **propensão de sinistro** e um classificador de **uso do veículo (comercial vs. particular)**.
+### Stack
 
-Formação em **Dados, IA e Estatística** (FIAP → USP 2027), com estudos autodidatas em inferência estatística.
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxZW0iIGhlaWdodD0iMWVtIiB2aWV3Qm94PSIwIDAgMjQgMjQiPjxnIGZpbGw9Im5vbmUiIHN0cm9rZT0id2hpdGUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLXdpZHRoPSIyIj48cGF0aCBkPSJNNCA2YTggMyAwIDEgMCAxNiAwQTggMyAwIDEgMCA0IDYiLz48cGF0aCBkPSJNNCA2djZhOCAzIDAgMCAwIDE2IDBWNiIvPjxwYXRoIGQ9Ik00IDEydjZhOCAzIDAgMCAwIDE2IDB2LTYiLz48L2c%2BPC9zdmc%2B&logoColor=white" alt="SQL">
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas">
+<img src="https://img.shields.io/badge/NumPy-4DABCF?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy">
+<img src="https://img.shields.io/badge/SciPy-0C55A5?style=for-the-badge&logo=scipy&logoColor=white" alt="SciPy">
+<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn">
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxZW0iIGhlaWdodD0iMWVtIiB2aWV3Qm94PSIwIDAgMTI4IDEyOCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik02NCAxMjZjLTE2LjUgMC0zMi4xLTYuNC00My44LTE4LjFTMiA4MC41IDIgNjRzNi40LTMyLjEgMTguMS00My44UzQ3LjQgMiA2NCAyczMyLjEgNi40IDQzLjggMTguMVMxMjYgNDcuNCAxMjYgNjRzLTYuNCAzMi4xLTE4LjEgNDMuOFM4MC41IDEyNiA2NCAxMjZNNjQgMy44Yy0xNi4wIDAtMzEuMSA2LjItNDIuNSAxNy42QzEwLjAgMzIuOCAzLjggNDcuOSAzLjggNjRzNi4yIDMxLjEgMTcuNiA0Mi41UzQ3LjkgMTI0LjEgNjQgMTI0LjFzMzEuMS02LjIgNDIuNS0xNy42UzEyNC4xIDgwLjAgMTI0LjEgNjRzLTYuMi0zMS4xLTE3LjYtNDIuNUM5NS4xIDEwLjAgODAuMCAzLjggNjQgMy44Ii8%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik02NCAxMTIuM2MtMjYuNiAwLTQ4LjMtMjEuNi00OC4zLTQ4LjNTMzcuMyAxNS42IDY0IDE1LjZTMTEyLjMgMzcuMyAxMTIuMyA2NFM5MC42IDExMi4zIDY0IDExMi4zbTAtOTZjLTI2LjIgMC00Ny42IDIxLjMtNDcuNiA0Ny42UzM3LjcgMTExLjYgNjQgMTExLjZTMTExLjYgOTAuMiAxMTEuNiA2NFM5MC4yIDE2LjMgNjQgMTYuMyIvPjxwYXRoIGZpbGw9IndoaXRlIiBkPSJNNjQgOTguM2MtMTguOSAwLTM0LjMtMTUuNC0zNC4zLTM0LjNTNDUuMCAyOS42IDY0IDI5LjZTOTguMyA0NS4wIDk4LjMgNjRTODIuOSA5OC4zIDY0IDk4LjNtMC02OGMtMTguNSAwLTMzLjYgMTUuMC0zMy42IDMzLjZTNDUuNCA5Ny42IDY0IDk3LjZTOTcuNiA4Mi41IDk3LjYgNjRTODIuNSAzMC4zIDY0IDMwLjMiLz48cGF0aCBmaWxsPSJ3aGl0ZSIgZD0iTTY0IDg0LjNjLTExLjIgMC0yMC4zLTkuMS0yMC4zLTIwLjNTNTIuNyA0My42IDY0IDQzLjZTODQuMyA1Mi43IDg0LjMgNjRTNzUuMiA4NC4zIDY0IDg0LjNtMC00MGMtMTAuOCAwLTE5LjYgOC44LTE5LjYgMTkuNlM1My4xIDgzLjYgNjQgODMuNlM4My42IDc0LjggODMuNiA2NFM3NC44IDQ0LjMgNjQgNDQuMyIvPjxwYXRoIGZpbGw9IndoaXRlIiBkPSJNNjQgNzEuM2MtNC4wIDAtNy4zLTMuMi03LjMtNy4zczMuMi03LjMgNy4zLTcuM3M3LjMgMy4yIDcuMyA3LjNzLTMuMiA3LjMtNy4zIDcuM20wLTE0Yy0zLjYgMC02LjYgMi45LTYuNiA2LjZzMi45IDYuNiA2LjYgNi42czYuNi0yLjkgNi42LTYuNnMtMi45LTYuNi02LjYtNi42Ii8%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0xMDcuMCA5Ni44TDY1LjEgNjQuMWwxMi4zLjAwMWEuNDEzLjQgMCAwIDAgLjQxMy0uNDEzYTEzLjkgMTMuOSAwIDAgMC0uNjg0LTQuM3YtLjAwMWEuNDE0LjQgMCAwIDAtLjUyMS0uMjY0bC0xMS42IDMuN0w4OS42IDMyLjJhLjQxNC40IDAgMCAwLS4wNjYtLjU4MWE0MSA0MSAwIDAgMC0xMS4xLTYuM2gtLjAwMWEuNDEuNCAwIDAgMC0uNTMxLjJMNjQuMCA2Mi4zTDUyLjIgMTAuN2EuNDE0LjQgMCAwIDAtLjQ5NS0uMzEyYTU0LjggNTQuOCAwIDAgMC0yMi44IDExLjNsLS4wMDIuMGEuNDEuNCAwIDAgMC0uMDUuNUw2Mi40IDYyLjVMMjEuMyA0Mi43aC0uMDAxYS40MTMuNCAwIDAgMC0uNTUxLjFjLTQuMyA5LjAtNS43IDE5LjQtMy45IDI5LjNhLjQxNS40IDAgMCAwIC40ODEuM2w0My43LTcuOWwtMjEuNyAxMC40aC0uMDAxYS40MTQuNCAwIDAgMC0uMTkyLjVhMjggMjggMCAwIDAgMi4xIDMuN2EuNDIuNCAwIDAgMCAuNTc3LjFMNjMuMyA2NC43bC03LjMgMzIuMGEuNDE2LjQgMCAwIDAgLjMxMS40YzIuNC41NyA1LjAuODU3IDcuNi44NTdjMS45LjAwMSAzLjgtLjE2IDUuNy0uNDgxYS40MTQuNCAwIDAgMCAuMzM5LS40NzdsLTUuNC0zMS44bDMyLjggNDEuMmEuNDE0LjQgMCAwIDAgLjU4LjBhNTQuNyA1NC43IDAgMCAwIDkuMC05LjFhLjQxMy40IDAgMCAwLS4wNzEtLjU4MSIvPjxwYXRoIGZpbGw9IndoaXRlIiBkPSJNNjQuMyAxMjUuM2gtLjdWNjQuOGwtNDIuNyA0Mi43bC0uNDk1LS40OTVsLjI0OC0uMjQ3TDYzLjEgNjQuM0gyLjZ2LS43aDYwLjVMMjAuMyAyMC44bC40OTUtLjQ5NUw2My42IDYzLjFWMi42aC43djYwLjVsNDIuNy00Mi43bC40OTUuNGwtLjI0OC4yTDY0LjggNjMuNmg2MC41di43SDY0LjhsNDIuNyA0Mi43bC0uNDk1LjRsLS4yNDctLjI0OEw2NC4zIDY0Ljh6Ii8%2BPC9zdmc%2B&logoColor=white" alt="Matplotlib">
+<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxZW0iIGhlaWdodD0iMWVtIiB2aWV3Qm94PSIwIDAgMTI4IDEyOCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik03MC4wIDMuMkM1MC45IDEuNCAzMS45IDcuOSAxOC4zIDIwLjhDLTIuNSA0MS4xLTUuOSA3Mi40IDEwLjAgOTYuM2wzLjEgNC4zYTYyIDYyIDAgMCAwIDUuMyA1LjVjMS42IDEuOSAzLjYgMy43IDUuMiA1LjVsLjk3NS43YzIuMyAxLjggMi4yIDEuNyAyLjMgMS44YzEgLjYgMy41IDEuOSA0LjUgMi40bDUuOCAyLjlsLjI4OC4xbC42NC4zbDQuNCAxLjJjMS40LjQ2MyAzLjAuODg5IDQuNSAxLjJsMy41LjkyNWMuOTIxLjEuNzIxLjAuOTIxLjFsLjU1LjFsNy4yLjYzNWMxLjIuMTAyIDIuOC4xNDYgNCAuMjc1Yy44NzctLjAyMyAxLjItLjA3IDEuOC0uMTFsLjQ5Ni4wbC40MzItLjA2bDEzLjAtMS43bC45MjQtLjIwN2wxLjgtLjdhNjYgNjYgMCAwIDAgMy42LTEuM3M2LjMtMi41IDcuNC0zLjBjMS44LS45MDkgMy40LTEuOSA1LjEtMy4wYzEuOC0xLjEgMy42LTIuNCA1LjQtMy44Yy4yNy0uMTIyLjQtLjM4Ny42LS41OGMxNC42LTExLjQgMjMuMS0yOC40IDIzLjMtNDYuNGMtLjAwMS0zMS4zLTI1LjAtNTcuNi01Ny45LTYwLjdabS02LjIuODE4YzM0LjguMDA0IDYzLjAgMjYuOCA2My4wIDU5LjloLjAwOGMtLjIyMiAxNS45LTcuMSAzMS4xLTE5LjEgNDIuMnYtNC44SDk0LjV2MTQuMXEtLjQ2Mi4yLS45MjcuNVY5OC40SDgwLjVWMTIxLjFxLS40NjUuMS0uOTMyLjJWOTEuM0g2Ni41djMyLjFxLS40NjUtLjAxOC0uOTMyLS4wNDJWODEuMEg1Mi41djQxLjdxLS40NjUtLjAyLS45MzItLjA0M3YtNDkuMUgzOC41djQ0LjdhNjUgNjUgMCAwIDEtLjkzMS0uMzE0di00Mi43SDI0LjV2MzQuOGE3NCA3NCAwIDAgMS0uOTI3LS42NTJWODQuNkgxMC40djEwLjVsLS4wMjUuMEMtMTUuMCA1NS41IDE0LjcgNC40IDYzLjcgNC4wWk0zNy41IDc1LjN2LS45MjNoLjAxdi0xLjZsMTQuOS4wMDhjMCA0LjcuMDMgNi4xLjAzIDcuNGM0LjAgMCA1LjguMDEyIDguMy4wMjVINTIuNWwxNC4wLjAxN3YxMC4ybC4wMDgtMTAuMmMwIDUuOS4wMjYgMTAuMi4wMjYgMTAuMmgxMy45bC4wNDIgNy4wbDEzLjkuMDQydjIuOWgxNC4wbC0uMDQyIDMuNnM5LjctOS42IDEzLjUtMjIuN2wtMi4zLS40NzRsLTIuMy0uNTA4bC0yLjMtLjU2NGwtMi4zLS42MDVsLTIuMy0uNjUybC0yLjMtLjcwM2wtMi4zLS43NDVsLTIuMy0uNzg3bC0yLjMtLjgzNWwtMi4zLS44NjdsLTIuMy0uOTFsLTIuMy0uOTMybC0yLjMtLjk3NGwtMi4zLS45ODJsLTIuMy0xbC0yLjMtMS4wbC0yLjMtMS4wbC0yLjMtMS4wbC0yLjMtLjk4MmwtMi4zLS45NjFsLTIuMy0uOTIzbC0yLjMtLjg4MWwtMi4zLS44MjZsLTIuMy0uNzY2bC0yLjMtLjcwM2wtMi4zLS42MjJsLTIuMy0uNTM4bC0yLjMtLjQ0NGwtMi4zLS4zNTZsLTIuMy0uMjU0bC0yLjMtLjE2MWwtMi4zLS4wNmwtMi4zLjA2bC0yLjMuMTQ4bC0yLjMuMjY3bC0yLjMuMzU2bC0yLjMuNDQ0bC0yLjMuNTM4bC0yLjMuNjIybC0yLjMuNzAzbC0yLjMuNzY2bC0yLjMuODI2bC0yLjMuODhsLTIuMy45MjRsLTIuMy45NmwtMi4zLjk4M2wtMi4zIDEuMGwtMi4zIDEuMGwtMi4zIDEuMGwtMi4zLjk5OWwtMi4zLjk4NmMuMTY5IDQuMyAzLjAgMTMuNSA2LjUgMjAuMGMwLTQuNy4wMzQtNC4wLjAzNC04LjBjNC4xIDAgMTMuMC4wMjYgMTMuOS4wMjZjMC02LjAuMDI2LTcuNy4wMjYtOS4ydi0uMDM0YzIuNiAwIDYuMC4wMjIgMTEuMS4wMzRIMjMuNWwxMy45LjAwOGMwLS44MjUuMC4yOC4wLjkxNXptMzUuOS02Ny44Yy0yLjQuMDI2LTMuMCAzLjItLjc3IDQuMGMtMi41Ljg3NS0xLjkgNC41Ljc5NSA0LjVjMi44LjA1NiAzLjUtMy43Ljc5Ni00LjVjMi4xLS44OTggMS41LTQtLjgyMS00LjB6bS00LjQuODIyYy0yLjYgMC0yLjYgMy44IDAgMy44czIuNi0zLjggMC0zLjhtLTkuMS4xODJjLTEuNS4xMjQtMS41IDIuMyAwIDIuNGMxLjguMTQ3IDEuOC0yLjUgMC0yLjRtNC42LjM4NWMtMi4zIDAtMi4zIDMuMyAwIDMuM3MyLjMtMy4zIDAtMy4zbS0yMC4zIDEuNWMtMi40LjExMS0yLjQgMy40IDAgMy42YzIuNC0uMTEgMi40LTMuNCAwLTMuNm0zOS4wLjIzN2MtMi4yIDAtMi4yIDMuMiAwIDMuMnMyLjItMy4yIDAtMy4ybS0zMi43LjI4NGMtMi45LjEyMy0yLjkgNC4yIDAgNC40YzMuMi4xMzUgMy4yLTQuNSAwLTQuNG00LjguNjI3Yy0xLjUgMC0xLjUgMi4xIDAgMi4xYzEuNSAwIDEuNS0yLjEgMC0yLjFtMjIuNC4xMzVjLTEuNi4wOTItMS42IDIuNCAwIDIuNWMxLjYtLjA5MyAxLjYtMi40IDAtMi41bS0zNy44LjMxM2MtMi4xLjEwNi0yLjEgMy4xIDAgMy4yYzIuMS0uMTA1IDIuMS0zLjEgMC0zLjJtMjguNi4xMTVjLTIuOSAwLTIuOSA0LjIgMCA0LjJzMi45LTQuMiAwLTQuMm0xOC4yIDEuMmMtMi44IDAtMi44IDQuMCAwIDQuMGEyLjIgMi4yIDAgMCAwIDEuMi0uMzY0Yy0uNjIyIDEuNS41NTggMy4xIDIuMiAzLjJjMy41LjIgMy41LTQuOSAwLTQuN2EyLjUgMi41IDAgMCAwLTEuNC40NThjLjQ1OS0xLjMtLjU4LTIuNi0yLjAtMi42bS0yNi42LjkzMWMtMi4zLjExLTIuMyAzLjQgMCAzLjVjMi4yLS4xNTIgMi4yLTMuMyAwLTMuNXptMjEuMi4zOThjLTIuNSAwLTIuNSAzLjUgMCAzLjVzMi41LTMuNSAwLTMuNW0tMjYuOS42NzNjLTEuOSAwLTEuOSAyLjggMCAyLjhzMS45LTIuOCAwLTIuOG0xMS4zLjI0NmMtMy4wIDAtMy4wIDQuMyAwIDQuM3MzLjAtNC4zIDAtNC4zbS0yMS4xLjE1NmMtMy4wIDAtMy4wIDQuMyAwIDQuM3MzLjAtNC4zIDAtNC4zbTQ5LjkuMzM1Yy0xLjcuMDk0LTEuNyAyLjUgMCAyLjZjMS45LjEwNSAxLjktMi43IDAtMi42bS0xNy40LjU1Yy0yLjMgMC0yLjMgMy4zIDAgMy4zczIuMy0zLjMgMC0zLjNtLTQyLjMuNjIzYy0yLjIuMTA3LTIuMiAzLjIgMCAzLjNjMi4yLS4xMDcgMi4yLTMuMiAwLTMuM200LjQuMTgyYy0yLjYuMTE2LTIuNiAzLjggMCAzLjljMi45LjEyOCAyLjktNC4wIDAtMy45bTMxLjAuMTQ4Yy0xLjUuMDg4LTEuNSAyLjIgMCAyLjJjMS43LjA5OSAxLjctMi4zIDAtMi4ybTE1LjMuNTA4Yy0zLjEgMC0zLjEgNC41IDAgNC41czMuMS00LjUgMC00LjV6bS0zNy4wLjU4NGMtMS42IDAtMS42IDIuMyAwIDIuM2MxLjYgMCAxLjYtMi4zIDAtMi4zbS0yMC4yLjIxMmMtMS44IDAtMS44IDIuNiAwIDIuNmMxLjctLjA5NCAxLjctMi41IDAtMi41em02OS4xLjA3NmMtMi4zLjE1My0yLjMgMy4zIDAgMy41YzIuMy0uMTUyIDIuMy0zLjMgMC0zLjVtLTE3LjQuODEzYy0yLjUuMTQ3LTIuNyAzLjYtLjI2MiA0LjBjLTIuNC44OS0xLjggNC4zLjc2MiA0LjRjMi44LS4xNDkgMy4xLTQuMS4yNjMtNC41YzIuMS0uODQ1IDEuNS0zLjgtLjc2Mi0zLjl6bS0yMC4zLjI5NmMtMi43LjE2Ny0yLjcgNC4wIDAgNC4yYzMuMS4xOSAzLjEtNC4zIDAtNC4ybS0xNS45LjE1N2MtMy4yLjEyOC0zLjIgNC42IDAgNC43YzMuMi0uMTI5IDMuMi00LjYgMC00LjdtMTEuMS4wMjZjLTIuNC4xMTEtMi40IDMuNSAwIDMuNmMyLjYuMTIzIDIuNi0zLjcgMC0zLjZtLTIyLjQuNTQ2Yy0yLjUgMC0yLjUgMy41IDAgMy41YzIuNSAwIDIuNS0zLjUgMC0zLjVtNTguMy4xOTljLTIuMCAwLTIuMCAyLjggMCAyLjhzMi4wLTIuOCAwLTIuOG0tMzkuNyAxLjNjLTIuNCAwLTIuNCAzLjQgMCAzLjRzMi40LTMuNCAwLTMuNG0yMy4wLjAzNGMtMi42IDAtMi42IDMuNyAwIDMuN3MyLjYtMy43IDAtMy43bS0zNS4wLjA5Yy0xLjIuMDA4LTIuMi45NDItMi4zIDIuMWEyLjIgMi4yIDAgMCAwLTEuNy0uNzkyYy0yLjkgMC0yLjkgNC4yIDAgNC4yYzEuMS0uMDA5IDIuMS0uODUgMi4yLTEuOWEyLjQgMi40IDAgMCAwIDEuOC44ODFjMy4xIDAgMy4xLTQuNSAwLTQuNXptMjkuNy4wMDhjLTEuOS4xLTEuOSAyLjggMCAyLjljMS45LS4xMDEgMS45LTIuOCAwLTIuOW0tNDAuMS4wNDJjLTIuMS4xMDYtMi4xIDMuMSAwIDMuMmMyLjEtLjEwNiAyLjEtMy4xIDAtMy4ybTc0LjMuMDE3Yy0zLjIgMC0zLjIgNC42IDAgNC42czMuMi00LjYgMC00LjZtLTcuOS4xMzFjLTIuNS4xMTMtMi41IDMuNiAwIDMuN2MyLjcuMTI1IDIuNy0zLjggMC0zLjdtLTMwLjcuMDUxYy0xLjUgMC0xLjUgMi4xIDAgMi4xczEuNS0yLjEgMC0yLjFNNTcuNiAyMy43Yy0yLjkuMTIzLTIuOSA0LjIgMCA0LjNjMi45LS4xMjMgMi45LTQuMiAwLTQuM20tMzMuMC4zMjJjLTEuOSAwLTEuOSAyLjggMCAyLjhjMS45IDAgMS45LTIuOCAwLTIuOG02My43Ljc3OWMtMi4xIDAtMi4xIDMuMCAwIDMuMHMyLjEtMy4wIDAtMy4wbTEwLjcuNTVjLTMuMSAwLTMuMSA0LjUgMCA0LjVjMy4xIDAgMy4xLTQuNCAwLTQuNHptLTU0LjAuNTV2LjAwNWMtMi4wLjEwMi0yLjAgMi45IDAgMy4wYzIuMSAwIDIuMS0zLjAgMC0zLjB6bTguNi4xODdjLTIuOSAwLTIuOSA0LjIgMCA0LjJzMi45LTQuMiAwLTQuMm0tNC40LjIxNmMtMi42IDAtMi42IDMuNyAwIDMuN3MyLjYtMy43IDAtMy43bTU4LjMuMTgyYy0yLjEgMC0yLjEgMy4wIDAgMy4wczIuMS0zLjAgMC0zLjBtLTEzLjEuMTFjLTIuNi4yMjgtMi42IDMuOSAwIDQuMWMzLjEuMjc0IDMuMS00LjQgMC00LjFtLTEwLjQuNjFjLTEuOSAwLTEuOSAyLjcgMCAyLjdjMS45IDAgMS45LTIuNyAwLTIuN20tNi45LjA1OWMtMS4wLjAzMS0yLjAuNzYyLTIuMiAxLjdjLS4xNzgtLjk4Mi0xLjAtMS43LTIuMS0xLjdjLTIuOSAwLTIuOSA0LjEgMCA0LjFjLjk4NC0uMDAzIDEuOC0uNjM0IDIuMC0xLjVjLjE4MyAxLjAgMS4xIDEuOCAyLjMgMS45YzMuMiAwIDMuMi00LjUgMC00LjVtLTguNy4xOTljLTIuNC4xMTEtMi40IDMuNSAwIDMuNmMyLjYuMTIyIDIuNi0zLjcgMC0zLjZtLTM0LjIuNDI4Yy0zLjIgMC0zLjIgNC41IDAgNC41czMuMi00LjUgMC00LjVtMjkuMi4wNTljLTEuOS4xLTEuOSAyLjggMCAyLjljMS45LS4xIDEuOS0yLjggMC0yLjltLTM1LjMuMTRjLTIuNyAwLTIuNyAzLjkgMCAzLjlzMi43LTMuOSAwLTMuOW03NS43LjM1NWMtMS44LjEtMS44IDIuNiAwIDIuN3YuMDA4YzIuMS4xNTcgMi4xLTIuOSAwLTIuN20tNDQuNi40NGMtMS42IDAtMS42IDIuMyAwIDIuM2MxLjYgMCAxLjYtMi4zIDAtMi4zbS0xNy43LjM0OGMtMi4xIDAtMi4xIDMuMCAwIDMuMGMyLjEgMCAyLjEtMy4wIDAtMy4wbS0yMS4xLjU1Yy0yLjEgMC0yLjEgMy4wIDAgMy4wczIuMS0zLjAgMC0zLjBtMjUuOS40NGMtMi42IDAtMi42IDMuOCAwIDMuOHMyLjYtMy44IDAtMy44bTguMC4zMDVjLTMuMi4xMjktMy4yIDQuNiAwIDQuN2MzLjItLjEyOCAzLjItNC42IDAtNC43bTUyLjYuMjQyYy0yLjQuMTEtMi40IDMuNSAwIDMuNmMyLjYuMTIyIDIuNi0zLjcgMC0zLjZtLTIyLjAuODE3bC0yLjMuMDVsLTIuMy4xNTdsLTIuMy4yNTRsLTIuMy4zNmwtMi4zLjQ0NWwtMi4zLjUzN2wtMi4zLjYyN2wtMi4zLjY5OWwtMi4zLjc2NmwtMi4zLjgyNWwtMi4zLjg5bC0yLjMuOTE0bC0yLjMuOTYxbC0yLjMuOTgybC0yLjMgMS4wbC0yLjMgMS4wbC0yLjMgMS4wbC0yLjMgMWwtMi4zLjk4NmwtMi4zLjk2NWwtMi4zLjkzNmwtMi4zLjkxbC0yLjMuODY4bC0yLjMuODM0bC0yLjMuNzg4bC0yLjMuNzQ1bC0yLjMuNzAzbC0yLjMuNjUybC0yLjMuNjA1bC0yLjMuNTU5bC0yLjMuNTEybC0yLjMuNDgzbC0yLjMuNDI3bC0yLjMuMzlsLTIuMy4zNDdjLS44OSAzLjktMS4xIDExLjItLjM1NiAxNC45TDUuMyA2OS42bDIuMy0xbDIuMy0xLjBsMi4zLTFsMi4zLS45OTlsMi4zLS45ODZsMi4zLS45NTdsMi4zLS45MzFsMi4zLS44NzNsMi4zLS44M2wyLjMtLjc2NmwyLjMtLjcwMmwyLjMtLjYyM2wyLjMtLjUzOGwyLjMtLjQ1M2wyLjMtLjM1NWwyLjMtLjI1NGwyLjMtLjE1M2wyLjMtLjA1NWwyLjMuMDU1bDIuMy4xNDlsMi4zLjI1OGwyLjMuMzU1bDIuMy40NTNsMi4zLjUzOGwyLjMuNjIzbDIuMy43MDJsMi4zLjc2MmwyLjMuODM0bDIuMy44NzdsMi4zLjkyN2wyLjMuOTU3bDIuMy45ODZsMi4zIDFsMi4zIDEuMGwyLjMgMWwyLjMgMS4wbDIuMy45OWwyLjMuOTYybDIuMy45NGwyLjMuOTFsMi4zLjg2OGwyLjMuODNsMi4zLjc5MWwyLjMuNzQ1bDIuMy42OTVsMi4zLjY1MmwyLjMuNjE0bDIuMy41NjNsMi4zLjUwOGwyLjcuNTI1YzQuNi0xNi4xIDEuNy0yOC42LTIuNi0zOS4wbC0yLjQtMS4wbC0yLjMtLjk4MmwtMi4zLS45NmwtMi4zLS45MmwtMi4zLS44ODVsLTIuMy0uODI1bC0yLjMtLjc2NmwtMi4zLS42OTlsLTIuMy0uNjI3bC0yLjMtLjUzN2wtMi4zLS40NDVsLTIuMy0uMzU2bC0yLjMtLjI1NGwtMi4zLS4xNnptLTIzLjMuMjc1Yy0yLjMgMC0yLjMgMy4zIDAgMy4zczIuMy0zLjMgMC0zLjNtNDkuMS41OTNjLTMuMCAwLTMuMCA0LjIgMCA0LjJzMy4wLTQuMiAwLTQuMk0yMy41IDMyLjZjLTIuNi4xMTYtMi42IDMuOCAwIDMuOWMyLjYtLjExNiAyLjYtMy44IDAtMy45bTE3LjEuNjE4Yy0yLjMuMTUzLTIuMyAzLjMgMCAzLjVjMi42LjE3NSAyLjYtMy43IDAtMy41em05LjEuMjA4Yy0zLjIgMC0zLjIgNC42IDAgNC42czMuMi00LjYgMC00LjZtLTE4LjEuMTljLTEuNCAwLTEuNCAyLjAgMCAyLjBzMS40LTIuMCAwLTIuMG0tMy44LjQ1M2MtMy4yIDAtMy4yIDQuNSAwIDQuNXMzLjItNC41IDAtNC41em0tMTMuNC4zNzNjLTIuMCAwLTIuMCAyLjkgMCAyLjljMi4wIDAgMi4wLTIuOSAwLTIuOXptMjEuMyAxLjFjLTIuMiAwLTIuMiAzLjEgMCAzLjFjMi4yIDAgMi4yLTMuMSAwLTMuMW0tMTIuNCAxLjBjLTEuMS4wMTQtMi4wLjc3LTIuMiAxLjhjLS4xNjYtLjkzOC0xLjAtMS42LTIuMC0xLjZjLTIuNi4xMTYtMi42IDMuOCAwIDMuOWMuOTgtLjAxIDEuOC0uNjczIDIuMC0xLjVjLjE2OCAxLjAgMS4xIDEuOCAyLjIgMS44YzIuOS0uMTIzIDIuOS00LjIgMC00LjN6bTIxLjMuNDM2Yy0zLjAuMTI0LTMuMCA0LjMgMCA0LjRjMy4yLjEzNSAzLjItNC42IDAtNC40bS0xMy4wIDEuMnYuMDA0Yy0xLjkuMTM5LTEuOSAyLjggMCAyLjljMi4wIDAgMi4wLTIuOSAwLTIuOXptLTE5LjUuNTA0Yy0yLjEuMTA1LTIuMSAzLjEgMCAzLjJjMi40LjExNyAyLjQtMy4zIDAtMy4ybTI3LjUuNzRjLTIuOSAwLTIuOSA0LjIgMCA0LjJzMi45LTQuMiAwLTQuMm0tMTIuNC4zOTljLTEuNyAwLTEuNyAyLjUgMCAyLjVzMS43LTIuNSAwLTIuNW0tNi40Ljk3Yy0xLjUuMDA4LTIuNyAxLjQtMi4zIDIuOWEyLjMgMi4zIDAgMCAwLTEuNy0uNzdjLTMuMCAwLTMuMCA0LjQgMCA0LjRjMS41LS4wMDMgMi42LTEuMyAyLjItMi43YTIuNCAyLjQgMCAwIDAgMS44LjgxM2MzLjAtLjE3NSAzLjAtNC40IDAtNC41bTE0LjMuMzNjLTIuNS4xNi0yLjUgMy43IDAgMy44YzIuOS4xODMgMi45LTQuMCAwLTMuOHptLTIzLjYgMS43Yy0yLjYgMC0yLjYgMy43IDAgMy43czIuNi0zLjcgMC0zLjd6bTIwLjIuNzAyYy0yLjYgMC0yLjYgMy43IDAgMy43czIuNi0zLjcgMC0zLjdtLTYuOCAxLjFjLTIuMC4xMDEtMi4wIDIuOSAwIDMuMGMyLjIuMTEyIDIuMi0zLjEgMC0zLjBtLTQuNSAyLjNjLTEuOCAwLTEuOCAyLjYgMCAyLjZzMS44LTIuNiAwLTIuNm0tNC4xIDEuM2MtMS40IDAtMS40IDIuMSAwIDIuMWMxLjQgMCAxLjQtMi4xIDAtMi4xTTcuMSA0OS4xYy0yLjcuMTE4LTIuNyAzLjkgMCA0LjBjMi44IDAgMi44LTQuMCAwLTQuMHoiLz48L3N2Zz4%3D&logoColor=white" alt="Seaborn">
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter">
+<img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white" alt="Google Colab">
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit">
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI">
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
+<img src="https://img.shields.io/badge/GitHub-6E7681?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
+<img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude">
 
-</td>
-<td width="45%" align="center" valign="middle">
-  <img src="assets/tentacao-de-cristo.png" width="72%" alt="A Tentação de Cristo, gravura de Gustave Doré"/>
-  <br><sub><i>"Ao Senhor teu Deus adorarás, e só a Ele servirás."</i> · Mt 4,10</sub>
-  <br><sub>Gustave Doré, <i>A Tentação de Cristo</i></sub>
-</td>
-</tr>
-</table>
+### Formação
 
-## <img src="https://api.iconify.design/tabler/stack-2.svg?color=%23A88532" height="24" align="top"/> Stack &nbsp;<sub><sup><i>Instrumenta</i></sup></sub>
+- <img src="assets/logos/fiap.png" height="15" alt="FIAP"/> &nbsp;**Tecnólogo em Inteligência Artificial**, FIAP, 2025 a 2027
+- <img src="assets/logos/ibm.png" height="15" alt="IBM"/> &nbsp;**Inferência Estatística**, IBM, estudo autodidata
 
-<img src="assets/stack.svg" width="100%" alt="Stack: Python, FastAPI, SQL, Pandas, SciPy, Scikit-learn, Matplotlib, Seaborn, Jupyter, Colab, Linux, GitHub"/>
+### Projetos
 
-## <img src="https://api.iconify.design/tabler/target-arrow.svg?color=%23A88532" height="24" align="top"/> O que eu faço &nbsp;<sub><sup><i>Opus</i></sup></sub>
+| Projeto | O que é |
+|---|---|
+| [Fraude em Cartão](https://github.com/twichhs/credit-card-fraud-detection) | Classificação com 1,7% de fraude: PR-AUC, validação estratificada e ajuste de threshold. |
+| [Risco Cardíaco](https://github.com/twichhs/risk_heart_model) | Regressão Logística com SHAP, K-Fold e app em Streamlit. |
+| [Ferramentas para Dados](https://github.com/twichhs/ferramentas-para-dados) | Utilitários do dia a dia: amostragem, enriquecimento de CEP, distância geográfica e sanity checks. |
 
-<table>
-<tr>
-<td align="center" width="33%" valign="top">
-<img src="https://api.iconify.design/tabler/shield-half-filled.svg?color=%23A88532" height="32"/><br>
-<b>Modelagem de Risco</b><br>
-<sub>Propensão de sinistro e uso do veículo (comercial vs. particular).</sub>
-</td>
-<td align="center" width="33%" valign="top">
-<img src="https://api.iconify.design/tabler/git-merge.svg?color=%23A88532" height="32"/><br>
-<b>Analytics & Pipelines</b><br>
-<sub>Pipelines de dados e features para pricing de seguros e risco.</sub>
-</td>
-<td align="center" width="33%" valign="top">
-<img src="https://api.iconify.design/tabler/presentation-analytics.svg?color=%23A88532" height="32"/><br>
-<b>Solution Selling</b><br>
-<sub>Tradução do modelo em proposta de valor para o cliente.</sub>
-</td>
-</tr>
-</table>
+### Contato
 
-## <img src="https://api.iconify.design/tabler/school.svg?color=%23A88532" height="24" align="top"/> Formação &nbsp;<sub><sup><i>Studia</i></sup></sub>
-
-<img src="assets/education.svg" width="100%" alt="FIAP · Graduação em Inteligência Artificial (conclusão mai/2027) → USP · Estatística para Data Science (mar–mai/2027) | Autodidata: IBM · Inferência Estatística"/>
-
-## <img src="https://api.iconify.design/tabler/refresh-dot.svg?color=%23A88532" height="24" align="top"/> Machine Learning &nbsp;<sub><sup><i>Adaptatio</i></sup></sub>
-
-<table>
-<tr>
-<td width="45%" align="center" valign="middle">
-  <img src="assets/mahoraga.gif" width="100%" alt="Mahoraga"/>
-</td>
-<td width="55%" valign="middle">
-
-<b><code>01</code> Análise exploratória com visão estatística</b><br><sub>Distribuições, testes de hipótese e outliers.</sub><br>
-<b><code>02</code> Variáveis com lift e poder preditivo</b><br><sub>Seleção das variáveis que mais discriminam o alvo.</sub><br>
-<b><code>03</code> Modelagem com oversampling</b><br><sub>Oversampling para eventos raros, como o sinistro.</sub><br>
-<b><code>04</code> Análise de resultados</b><br><sub>Métricas técnicas e impacto no negócio.</sub><br>
-<b><code>05</code> Validação cruzada e out-of-time</b><br><sub>Teste em safras fora do período de treino.</sub>
-
-</td>
-</tr>
-</table>
-
-<!-- Painel de métricas: siga as instruções em metrics.yml e depois descomente a linha abaixo.
-<p align="center"><img src="github-metrics.svg" width="100%" alt="GitHub metrics"/></p>
--->
-
-<img src="assets/divider.svg" width="100%" alt=""/>
-
-<p align="center">
-  <em>"Tudo o que fizerdes, fazei-o de bom coração, como para o Senhor e não para os homens."</em> · Cl 3,23<br>
-  <sub>Laudetur Iesus Christus</sub>
-</p>
+<a href="https://www.linkedin.com/in/leonardo-barros-07330822a"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxZW0iIGhlaWdodD0iMWVtIiB2aWV3Qm94PSIwIDAgMjQgMjQiPjxwYXRoIGZpbGw9IndoaXRlIiBkPSJNMTkgM2EyIDIgMCAwIDEgMiAydjE0YTIgMiAwIDAgMS0yIDJINWEyIDIgMCAwIDEtMi0yVjVhMiAyIDAgMCAxIDItMnptLS41IDE1LjV2LTUuM2EzLjI2IDMuMjYgMCAwIDAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMzIgMS4zdi0xLjExaC0yLjc5djguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTN6TTYuODggOC41NmExLjY4IDEuNjggMCAwIDAgMS42OC0xLjY4YzAtLjkzLS43NS0xLjY5LTEuNjgtMS42OWExLjY5IDEuNjkgMCAwIDAtMS42OSAxLjY5YzAgLjkzLjc2IDEuNjggMS42OSAxLjY4bTEuMzkgOS45NHYtOC4zN0g1LjV2OC4zN3oiLz48L3N2Zz4%3D&logoColor=white" alt="LinkedIn"></a>
+<a href="mailto:leobarroscunha@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>

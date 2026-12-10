@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="30" viewBox="0 0 1000 30" role="img" aria-label="divisor">
-<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#A88532" stop-opacity="0"/><stop offset=".5" stop-color="#A88532" stop-opacity=".75"/><stop offset="1" stop-color="#A88532" stop-opacity="0"/></linearGradient>
-<radialGradient id="d"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".4" stop-color="#D6C08A"/><stop offset="1" stop-color="#D6C08A" stop-opacity="0"/></radialGradient></defs>
-<style>.dot { animation: run 5s ease-in-out infinite; } @keyframes run { 0% { transform: translateX(80px); opacity:0 } 15%,85% { opacity:1 } 100% { transform: translateX(920px); opacity:0 } }</style>
-<line x1="0" y1="15" x2="485" y2="15" stroke="url(#g)" stroke-width="1.2"/>
-<line x1="515" y1="15" x2="1000" y2="15" stroke="url(#g)" stroke-width="1.2"/>
-<rect x="498.6" y="3.0" width="2.9" height="24.0" rx="1.0" fill="#A88532"/><rect x="492.6" y="8.8" width="14.9" height="2.9" rx="1.0" fill="#A88532"/>
-<circle class="dot" cx="0" cy="15" r="9" fill="url(#d)"/>
-</svg>
