@@ -1,4 +1,4 @@
-# Leonardo Barros > Analytics & Machine Learning
+# Leonardo Barros > Ciência de Dados
 
 <img src="assets/medalhao.png" align="right" width="120" alt="Detalhe de A Tentação de Cristo, gravura de Gustave Doré"/>
 
